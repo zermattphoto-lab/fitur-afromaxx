@@ -1,1 +1,1 @@
-# fitur-afromaxx
+# Afromaxx proposal
